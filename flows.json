@@ -1111,7 +1111,8 @@
         "y": 60,
         "wires": [
             [
-                "b30fba4b5d2edcc7"
+                "b30fba4b5d2edcc7",
+                "1a1d02321dcd48b6"
             ]
         ]
     },
@@ -2759,6 +2760,22 @@
                 "f3c7e4c4e55eade3"
             ]
         ]
+    },
+    {
+        "id": "1a1d02321dcd48b6",
+        "type": "debug",
+        "z": "83e73a6f11548be3",
+        "name": "debug 2",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 300,
+        "y": 120,
+        "wires": []
     },
     {
         "id": "5dbbee93a99e26c2",
